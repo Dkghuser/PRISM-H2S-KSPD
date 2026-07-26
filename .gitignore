@@ -1,0 +1,16 @@
+# Node & npm
+node_modules/
+npm-debug.log
+.DS_Store
+
+# Catalyst generated files (re‑created on deploy)
+.catalyst/
+catalyst-debug.log
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Build artefacts (if you have a build step)
+dist/
+build/
